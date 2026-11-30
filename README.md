@@ -215,37 +215,6 @@ A Python security utility that evaluates password strength through entropy calcu
 
 ---
 
-## `04 // SECURITY LAB ENVIRONMENT`
-
-My practical learning environment focuses on network monitoring, intrusion detection, and centralized security event analysis.
-
-```text
-                 KALI LINUX
-              Traffic Generation
-                      |
-               NETWORK TRAFFIC
-                      |
-             +--------+--------+
-             |                 |
-          SURICATA            ZEEK
-           IDS/IPS             NSM
-             |                 |
-             +--------+--------+
-                      |
-               SECURITY EVENTS
-                      |
-                    WAZUH
-                 SIEM / XDR
-                      |
-              DETECTION & ANALYSIS
-                      |
-              INVESTIGATION
-                 & RESPONSE
-```
-
-*Conceptual representation of my security lab learning architecture. Individual integrations and implementation details are documented separately.*
-
----
 
 ## `05 // TECHNICAL ARSENAL`
 
