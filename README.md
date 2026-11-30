@@ -150,31 +150,32 @@ A hands-on Network Security Monitoring lab combining Suricata IDS/IPS and Zeek t
 
 ### 03. 🔍 IBM QRadar Manual Offense & Log Analysis
 
-**Project:** Week 6 — SOC Analyst Training
+**Project:** Week 6 — SOC Analyst Training  
+**Repository:** [qradar-manual-offense-analysis](https://github.com/phantomroot0x/qradar-manual-offense-analysis)
 
-A scenario-based SIEM investigation exercise involving IBM QRadar offense and event data.
+A scenario-based SIEM investigation exercise focused on manually analyzing IBM QRadar offenses, correlating security events, and assessing potential threats.
 
 **Investigation Scenarios:**
 
-- Repeated authentication failures against a jump host
-- Low-and-slow Command and Control beaconing
-- Sequential port scanning followed by SQL injection
-- High-entropy DNS queries and suspected tunneling
+- Repeated authentication failures followed by a successful login
+- Low-and-slow Command and Control (C2) beaconing
+- Sequential port scanning followed by SQL injection attempts
+- High-entropy DNS queries indicating suspected DNS tunneling
 
 **Analytical Activities:**
 
-- Five-question investigation methodology
-- Timeline reconstruction
-- Event and entity correlation
-- MITRE ATT&CK mapping
-- Incident classification
-- Confidence assessment
-- Incident response recommendations
-- Tier-2 escalation documentation
+- Applied a five-question investigation methodology
+- Reconstructed event timelines
+- Correlated events, source IPs, and destination entities
+- Mapped observed behaviors to MITRE ATT&CK
+- Classified incidents and assessed investigation confidence
+- Identified missing telemetry and evidence gaps
+- Developed incident response recommendations
+- Prepared Tier-2 escalation documentation
 
-**Focus:** SIEM Analysis | Log Investigation | MITRE ATT&CK | Incident Triage
+**Focus:** IBM QRadar | SIEM Offense Analysis | Log Investigation | MITRE ATT&CK | Incident Triage
 
-*The exercise uses sample offense scenarios and is documented as an analytical training project, not a production QRadar deployment.*
+*This project uses sample offense scenarios for analytical training. It demonstrates manual investigation methodology rather than a live or production QRadar deployment.*
 
 ---
 
