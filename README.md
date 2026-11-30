@@ -1,89 +1,114 @@
- 
-<!-- =====================================================
-     MUHAMMAD ZUBAIR | CYBERSECURITY PORTFOLIO
-     GitHub: phantomroot0x
-     Theme: Terminal Green + Bento Grid + Cyberpunk
-===================================================== -->
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B2D,50:073B50,100:087E8B&height=180&section=header&text=MUHAMMAD%20ZUBAIR&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%20SOC%20%7C%20BLUE%20TEAM%20%7C%20DFIR&descSize=14&descAlignY=62&descColor=8FE3E0" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a0d,50:003b20,100:00ff66&height=180&section=header&text=PHANTOMROOT0X&fontSize=48&fontColor=00ff66&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%20SOC%20%7C%20BLUE%20TEAM%20%7C%20DFIR&descSize=14&descAlignY=60&descColor=ccffdd" width="100%"/>
+### Cybersecurity Student | SOC Analyst Intern | Blue Team
 
-<br>
+**Understand. Detect. Investigate. Defend.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=00FF66&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Muhammad+Zubair;Computer+Science+Student;SOC+%7C+Blue+Team+%7C+Network+Security;Malware+Analysis+%7C+DFIR;Learn.+Build.+Analyze.+Document." alt="Typing SVG"/>
+[![GitHub](https://img.shields.io/badge/GitHub-phantomroot0x-102A43?style=flat-square&logo=github)](https://github.com/phantomroot0x)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muhammad-zubair-a30395309)
+[![Profile Views](https://komarev.com/ghpvc/?username=phantomroot0x&color=087E8B&style=flat-square)](https://github.com/phantomroot0x)
 
 </div>
 
 ---
 
-## `01 // SYSTEM IDENTITY`
+## `01 // ABOUT ME`
 
 ```bash
 ┌──(phantomroot0x㉿kali)-[~]
 └─$ whoami
 
 Muhammad Zubair
-
-┌──(phantomroot0x㉿kali)-[~]
-└─$ cat profile.txt
-
-ROLE       : Computer Science Student
-UNIVERSITY : University of Buner
-FIELD      : Cybersecurity
-FOCUS      : SOC | Blue Team | Network Security
-INTERESTS  : Malware Analysis | DFIR | Threat Intelligence
-OBJECTIVE  : Building practical defensive security expertise
 ```
 
-I'm a **Computer Science student** developing practical cybersecurity skills through security operations training, hands-on labs, technical projects, and security investigations.
+I'm a **Computer Science student at the University of Buner** with a strong interest in cybersecurity, particularly Security Operations (SOC), Blue Team engineering, Network Security, and Digital Forensics and Incident Response (DFIR).
 
-My primary focus is understanding how security events are detected, investigated, correlated, and documented.
+I develop my skills through practical security labs, investigation exercises, technical projects, and continuous learning.
 
-I believe effective security analysis requires more than knowing security tools. It requires understanding the underlying technologies, interpreting evidence, and making defensible technical conclusions.
+My primary interest is understanding how security events are detected, correlated, investigated, and handled in real-world environments.
 
----
+**Current Professional Focus:**
 
-## `02 // SECURITY OPERATIONS`
-
-<div align="center">
-
-| 🛡️ SOC & BLUE TEAM | 🌐 NETWORK SECURITY |
-|:---:|:---:|
-| Security Monitoring | Network Traffic Analysis |
-| Threat Detection | IDS / IPS |
-| Alert Investigation | DNS / HTTP / TLS |
-| Incident Response | PCAP Analysis |
-
-| 🦠 MALWARE ANALYSIS | 🔎 DFIR |
-|:---:|:---:|
-| Static Analysis | Evidence Collection |
-| PE Investigation | IOC Extraction |
-| Entropy Analysis | Incident Investigation |
-| Threat Intelligence | Technical Documentation |
-
-</div>
+- Security Operations Center (SOC)
+- SIEM Monitoring and Alert Investigation
+- Network Security Monitoring
+- Malware Analysis and DFIR
+- Threat Intelligence
+- Security Automation with Python
 
 ---
 
-## `03 // FEATURED OPERATIONS`
+## `02 // TECHNICAL FOCUS`
 
-### 🦠 OPERATION 01 — WINDOWS MALWARE ANALYSIS & IR
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<details open>
-<summary><b>View Investigation Details</b></summary>
+### 🛡️ SOC & BLUE TEAM
+
+- Security Monitoring
+- Alert Investigation
+- Threat Detection
+- Incident Response
+- SIEM Operations
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 NETWORK SECURITY
+
+- Network Traffic Analysis
+- IDS / IPS
+- DNS / HTTP / TLS Analysis
+- PCAP Investigation
+- Network Event Correlation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🦠 MALWARE ANALYSIS
+
+- Static Analysis
+- PE Investigation
+- File Hashing
+- Entropy Analysis
+- Threat Intelligence
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 DFIR
+
+- Evidence Collection
+- IOC Extraction
+- Incident Investigation
+- Technical Documentation
+- Investigation Methodology
+
+</td>
+</tr>
+</table>
+
+---
+
+## `03 // FEATURED PROJECTS`
+
+### 01. 🦠 Windows Malware Analysis & Incident Response
 
 **Repository:** [windows-malware-analysis-ir](https://github.com/phantomroot0x/windows-malware-analysis-ir)
 
-A practical Windows malware investigation project focused on suspicious PE executables, static analysis, file characteristics, entropy investigation, and threat intelligence enrichment.
+A practical malware investigation project focused on examining suspicious Windows PE executables through static analysis and threat intelligence enrichment.
 
-**Investigation capabilities:**
+**Investigation Activities:**
 
-- PE file structure and metadata analysis
+- PE structure and metadata analysis
 - File hashing and identification
 - String extraction and investigation
-- Section entropy analysis
-- Overlay analysis
+- Section and overlay entropy analysis
 - Digital signature verification
 - VirusTotal intelligence enrichment
 - MalwareBazaar sample investigation
@@ -92,22 +117,17 @@ A practical Windows malware investigation project focused on suspicious PE execu
 
 **Tools:** PEStudio, Detect It Easy, TrID, Strings, CertUtil, VirusTotal, MalwareBazaar.
 
-**[↗ Explore Repository](https://github.com/phantomroot0x/windows-malware-analysis-ir)**
-
-</details>
+[![Explore Repository](https://img.shields.io/badge/EXPLORE%20PROJECT-087E8B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/phantomroot0x/windows-malware-analysis-ir)
 
 ---
 
-### 🛡️ OPERATION 02 — SURICATA + ZEEK NETWORK SECURITY MONITORING
-
-<details open>
-<summary><b>View Network Security Lab</b></summary>
+### 02. 🛡️ Suricata + Zeek Network Security Monitoring
 
 **Repository:** [suricata-zeek-network-security-monitoring](https://github.com/phantomroot0x/suricata-zeek-network-security-monitoring)
 
-A hands-on Network Security Monitoring environment combining Suricata IDS/IPS and Zeek for traffic inspection, suspicious activity detection, and network event investigation.
+A hands-on Network Security Monitoring lab combining Suricata IDS/IPS and Zeek to investigate network traffic and identify suspicious activities.
 
-**Implemented activities:**
+**Implemented Activities:**
 
 - Suricata IDS/IPS deployment
 - Emerging Threats rule management
@@ -117,30 +137,54 @@ A hands-on Network Security Monitoring environment combining Suricata IDS/IPS an
 - `fast.log` investigation
 - `eve.json` event analysis
 - Zeek HTTP analysis
-- DNS monitoring
-- TLS traffic investigation
+- DNS and TLS traffic investigation
 - PCAP analysis
 - Nmap traffic investigation
 - Suricata and Zeek event correlation
 
 **Tools:** Suricata, Zeek, Wireshark, Nmap, Linux.
 
-**[↗ Explore Repository](https://github.com/phantomroot0x/suricata-zeek-network-security-monitoring)**
-
-</details>
+[![Explore Repository](https://img.shields.io/badge/EXPLORE%20PROJECT-087E8B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/phantomroot0x/suricata-zeek-network-security-monitoring)
 
 ---
 
-### 🔐 OPERATION 03 — PHISHGUARD
+### 03. 🔍 IBM QRadar Manual Offense & Log Analysis
 
-<details>
-<summary><b>View Project Details</b></summary>
+**Project:** Week 6 — SOC Analyst Training
+
+A scenario-based SIEM investigation exercise involving IBM QRadar offense and event data.
+
+**Investigation Scenarios:**
+
+- Repeated authentication failures against a jump host
+- Low-and-slow Command and Control beaconing
+- Sequential port scanning followed by SQL injection
+- High-entropy DNS queries and suspected tunneling
+
+**Analytical Activities:**
+
+- Five-question investigation methodology
+- Timeline reconstruction
+- Event and entity correlation
+- MITRE ATT&CK mapping
+- Incident classification
+- Confidence assessment
+- Incident response recommendations
+- Tier-2 escalation documentation
+
+**Focus:** SIEM Analysis | Log Investigation | MITRE ATT&CK | Incident Triage
+
+*The exercise uses sample offense scenarios and is documented as an analytical training project, not a production QRadar deployment.*
+
+---
+
+### 04. 🔐 PhishGuard
 
 **Repository:** [phishguard](https://github.com/phantomroot0x/phishguard)
 
 A Python-based phishing analysis project designed to evaluate suspicious messages and URLs using sender information, suspicious keywords, URL characteristics, and risk scoring.
 
-**Key concepts:**
+**Key Concepts:**
 
 - Phishing indicators
 - Suspicious URL analysis
@@ -149,22 +193,17 @@ A Python-based phishing analysis project designed to evaluate suspicious message
 - Risk scoring
 - Basic security automation
 
-**[↗ Explore Repository](https://github.com/phantomroot0x/phishguard)**
-
-</details>
+[![Explore Repository](https://img.shields.io/badge/EXPLORE%20PROJECT-087E8B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/phantomroot0x/phishguard)
 
 ---
 
-### 🔑 OPERATION 04 — PASSWORD STRENGTH CHECKER
-
-<details>
-<summary><b>View Project Details</b></summary>
+### 05. 🔑 Password Strength Checker
 
 **Repository:** [password-strength-checker](https://github.com/phantomroot0x/password-strength-checker)
 
-A Python security utility that evaluates password strength using entropy calculations, password length, and character diversity.
+A Python security utility that evaluates password strength through entropy calculations, password length, and character diversity.
 
-**Key concepts:**
+**Key Concepts:**
 
 - Password entropy
 - Character diversity
@@ -172,51 +211,39 @@ A Python security utility that evaluates password strength using entropy calcula
 - Python CLI development
 - Basic cryptographic concepts
 
-**[↗ Explore Repository](https://github.com/phantomroot0x/password-strength-checker)**
-
-</details>
+[![Explore Repository](https://img.shields.io/badge/EXPLORE%20PROJECT-087E8B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/phantomroot0x/password-strength-checker)
 
 ---
 
-## `04 // SECURITY LAB ARCHITECTURE`
+## `04 // SECURITY LAB ENVIRONMENT`
 
-My practical learning environment combines network monitoring, intrusion detection, and centralized security event analysis.
-
-<div align="center">
+My practical learning environment focuses on network monitoring, intrusion detection, and centralized security event analysis.
 
 ```text
-                  ┌──────────────────┐
-                  │    KALI LINUX    │
-                  │  Traffic Source  │
-                  └────────┬─────────┘
-                           │
-                    NETWORK TRAFFIC
-                           │
-              ┌────────────┴────────────┐
-              │                         │
-       ┌──────▼───────┐          ┌──────▼──────┐
-       │  SURICATA    │          │    ZEEK     │
-       │   IDS / IPS  │          │     NSM     │
-       └──────┬───────┘          └──────┬──────┘
-              │                         │
-              └────────────┬────────────┘
-                           │
-                    SECURITY EVENTS
-                           │
-                    ┌──────▼──────┐
-                    │    WAZUH    │
-                    │ SIEM / XDR  │
-                    └──────┬──────┘
-                           │
-                  DETECTION & ANALYSIS
-                           │
-                    ┌──────▼──────┐
-                    │ INVESTIGATION│
-                    │  & RESPONSE  │
-                    └─────────────┘
+                 KALI LINUX
+              Traffic Generation
+                      |
+               NETWORK TRAFFIC
+                      |
+             +--------+--------+
+             |                 |
+          SURICATA            ZEEK
+           IDS/IPS             NSM
+             |                 |
+             +--------+--------+
+                      |
+               SECURITY EVENTS
+                      |
+                    WAZUH
+                 SIEM / XDR
+                      |
+              DETECTION & ANALYSIS
+                      |
+              INVESTIGATION
+                 & RESPONSE
 ```
 
-</div>
+*Conceptual representation of my security lab learning architecture. Individual integrations and implementation details are documented separately.*
 
 ---
 
@@ -224,57 +251,53 @@ My practical learning environment combines network monitoring, intrusion detecti
 
 ### 💻 Programming & Development
 
-![Python](https://img.shields.io/badge/Python-001a0d?style=for-the-badge&logo=python&logoColor=00ff66)
-![Bash](https://img.shields.io/badge/Bash-001a0d?style=for-the-badge&logo=gnubash&logoColor=00ff66)
-![Git](https://img.shields.io/badge/Git-001a0d?style=for-the-badge&logo=git&logoColor=00ff66)
-![GitHub](https://img.shields.io/badge/GitHub-001a0d?style=for-the-badge&logo=github&logoColor=00ff66)
+![Python](https://img.shields.io/badge/Python-183A52?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-183A52?style=flat-square&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-183A52?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-183A52?style=flat-square&logo=github&logoColor=white)
 
 ### 🐧 Operating Systems
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-001a0d?style=for-the-badge&logo=kalilinux&logoColor=00ff66)
-![Linux](https://img.shields.io/badge/Linux-001a0d?style=for-the-badge&logo=linux&logoColor=00ff66)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-001a0d?style=for-the-badge&logo=ubuntu&logoColor=00ff66)
-![Windows](https://img.shields.io/badge/Windows-001a0d?style=for-the-badge&logo=windows&logoColor=00ff66)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-183A52?style=flat-square&logo=kalilinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-183A52?style=flat-square&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-183A52?style=flat-square&logo=ubuntu&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-183A52?style=flat-square&logo=windows&logoColor=white)
 
 ### 🛡️ Security Tools
 
-![Wazuh](https://img.shields.io/badge/Wazuh-001a0d?style=for-the-badge&logo=wazuh&logoColor=00ff66)
-![Suricata](https://img.shields.io/badge/Suricata-001a0d?style=for-the-badge&logoColor=00ff66)
-![Zeek](https://img.shields.io/badge/Zeek-001a0d?style=for-the-badge&logoColor=00ff66)
-![Wireshark](https://img.shields.io/badge/Wireshark-001a0d?style=for-the-badge&logo=wireshark&logoColor=00ff66)
-![Nmap](https://img.shields.io/badge/Nmap-001a0d?style=for-the-badge&logoColor=00ff66)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-001a0d?style=for-the-badge&logo=burpsuite&logoColor=00ff66)
-![Metasploit](https://img.shields.io/badge/Metasploit-001a0d?style=for-the-badge&logo=metasploit&logoColor=00ff66)
-![PEStudio](https://img.shields.io/badge/PEStudio-001a0d?style=for-the-badge&logoColor=00ff66)
+![Wazuh](https://img.shields.io/badge/Wazuh-183A52?style=flat-square)
+![IBM QRadar](https://img.shields.io/badge/IBM_QRadar-183A52?style=flat-square)
+![Suricata](https://img.shields.io/badge/Suricata-183A52?style=flat-square)
+![Zeek](https://img.shields.io/badge/Zeek-183A52?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-183A52?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-183A52?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-183A52?style=flat-square)
+![Metasploit](https://img.shields.io/badge/Metasploit-183A52?style=flat-square)
 
 ### 🧠 Security Concepts
 
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-001a0d?style=for-the-badge&logoColor=00ff66)
-![DNS](https://img.shields.io/badge/DNS-001a0d?style=for-the-badge&logoColor=00ff66)
-![HTTP/HTTPS](https://img.shields.io/badge/HTTP%2FHTTPS-001a0d?style=for-the-badge&logoColor=00ff66)
-![TLS](https://img.shields.io/badge/TLS-001a0d?style=for-the-badge&logoColor=00ff66)
-![PCAP](https://img.shields.io/badge/PCAP_Analysis-001a0d?style=for-the-badge&logoColor=00ff66)
-![IDS/IPS](https://img.shields.io/badge/IDS%2FIPS-001a0d?style=for-the-badge&logoColor=00ff66)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-001a0d?style=for-the-badge&logoColor=00ff66)
-![IOC Analysis](https://img.shields.io/badge/IOC_Analysis-001a0d?style=for-the-badge&logoColor=00ff66)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-183A52?style=flat-square)
+![DNS](https://img.shields.io/badge/DNS-183A52?style=flat-square)
+![HTTP/HTTPS](https://img.shields.io/badge/HTTP%2FHTTPS-183A52?style=flat-square)
+![TLS](https://img.shields.io/badge/TLS-183A52?style=flat-square)
+![PCAP](https://img.shields.io/badge/PCAP_Analysis-183A52?style=flat-square)
+![IDS/IPS](https://img.shields.io/badge/IDS%2FIPS-183A52?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-183A52?style=flat-square)
+![IOC Analysis](https://img.shields.io/badge/IOC_Analysis-183A52?style=flat-square)
 
 ---
 
 ## `06 // CERTIFICATIONS & TRAINING`
 
-<div align="center">
+| Credential / Training | Organization |
+|:---|:---|
+| ISO/IEC 27001 Information Security Associate™ | SkillFront |
+| Google Foundations of Cybersecurity | Coursera |
+| Ethical Hacking Training | Zynex Solutions |
+| SOC Training | Secure Dev Labs |
+| SOC Internship Program — Batch III | Secure Dev Labs |
 
-| CREDENTIAL | ISSUING ORGANIZATION | YEAR |
-|:---|:---:|:---:|
-| ISO/IEC 27001 Information Security Associate™ | SkillFront | 2026 |
-| Google Foundations of Cybersecurity | Coursera | 2026 |
-| Ethical Hacking Training | Zynex Solutions | 2025 |
-| SOC Training | Secure Dev Labs | 2026 |
-| SOC Internship Program — Batch III | Secure Dev Labs | 2026 |
-
-</div>
-
-**Credential verification:**
+**Credential Verification:**
 
 - [ISO/IEC 27001 — SkillFront Badge](https://www.skillfront.com/Badges/07151420182791)
 - [Google Cybersecurity — Coursera Certificate](https://www.coursera.org/account/accomplishments/verify/ZIT667WM1XEN)
@@ -287,9 +310,9 @@ My practical learning environment combines network monitoring, intrusion detecti
 
 **Duration:** One Month
 
-Completed a SOC internship program focused on practical security operations training and cybersecurity fundamentals.
+Completed a SOC internship involving practical security operations training and cybersecurity fundamentals.
 
-**Areas of exposure:**
+**Areas of Exposure:**
 
 - SOC operations fundamentals
 - Security monitoring concepts
@@ -297,7 +320,7 @@ Completed a SOC internship program focused on practical security operations trai
 - Security event investigation
 - SIEM fundamentals
 
-**Documentation:** [View Internship Completion Letter](https://lnkd.in/p/dhGmchiH)
+[View Internship Completion Letter](https://lnkd.in/p/dhGmchiH)
 
 ---
 
@@ -305,7 +328,7 @@ Completed a SOC internship program focused on practical security operations trai
 
 ### ⚔️ HACK THE BOX
 
-**Machine: CAP — Completed**
+**Machine:** CAP — Completed
 
 Practical experience involving:
 
@@ -315,48 +338,34 @@ Practical experience involving:
 - Linux privilege escalation
 - Linux `cap_setuid` capability exploitation
 
-**[View HTB Achievement](https://labs.hackthebox.com/achievement/machine/3046138/351)**
+[View HTB Achievement](https://labs.hackthebox.com/achievement/machine/3046138/351)
 
 ### 🔎 TRYHACKME
 
-| ROOM | ACHIEVEMENT |
+| Room | Achievement |
 |:---|:---|
-| Defensive Security Intro | [View Room](https://tryhackme.com/room/defensivesecurityintroexp/congratulations?step=room-completion-share) |
+| Defensive Security Intro | [View Room](https://tryhackme.com/room/defensivesecurityintroexp) |
 | Junior Security Analyst Intro | [View Room](https://tryhackme.com/room/jrsecanalystintrouxo) |
 
 ---
 
 ## `09 // CURRENT DEVELOPMENT`
 
-```bash
-┌──(phantomroot0x㉿kali)-[~]
-└─$ whoami
+I'm currently focusing on strengthening my practical SOC skills and developing security automation capabilities.
 
-Muhammad Zubair
-
-┌──(phantomroot0x㉿kali)-[~]
-└─$ cat profile.txt
-
-ROLE       : Computer Science Student
-UNIVERSITY : University of Buner
-FIELD      : Cybersecurity
-FOCUS      : SOC | Blue Team | Network Security
-INTERESTS  : Malware Analysis | DFIR | Threat Intelligence
-
-MINDSET    : Learning && Building
-APPROACH   : Side by side, bit by bit.
-OBJECTIVE  : Learn. Build. Break. Analyze. Improve.
-```
-
-**Portfolio roadmap:**
-
-| PROJECT | DOMAIN | STATUS |
+| Project / Learning Area | Domain | Status |
 |:---|:---|:---:|
-| Windows Malware Analysis & IR | Malware / DFIR | ✅ Completed |
-| Suricata + Zeek NSM | Network Security / SOC | ✅ Completed |
-| Threat Intelligence Analysis | Threat Intelligence | 🔄 Developing |
-| Web Security Labs | AppSec / VAPT | 🔄 Developing |
-| Linux Malware Analysis | Malware / DFIR | 🔄 Planned |
+| Windows Malware Analysis & IR | Malware / DFIR | Completed |
+| Suricata + Zeek NSM | Network Security | Completed |
+| QRadar Manual Offense Analysis | SIEM / SOC | Completed |
+| Wazuh Detection & Enrichment Pipeline | SOC Automation | Developing |
+| Threat Intelligence Analysis | CTI | Developing |
+| Web Security Labs | Application Security | Developing |
+| Linux Malware Analysis | Malware / DFIR | Planned |
+
+**Learning Approach:**
+
+`LEARN → BUILD → TEST → INVESTIGATE → DOCUMENT → IMPROVE`
 
 ---
 
@@ -364,13 +373,11 @@ OBJECTIVE  : Learn. Build. Break. Analyze. Improve.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=phantomroot0x&show_icons=true&hide_border=true&bg_color=001a0d&title_color=00ff66&icon_color=00ff66&text_color=ccffdd" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=phantomroot0x&show_icons=true&hide_border=true&bg_color=071B2D&title_color=42D6C5&icon_color=42D6C5&text_color=D6E5F0" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=phantomroot0x&layout=compact&hide_border=true&bg_color=001a0d&title_color=00ff66&text_color=ccffdd" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=phantomroot0x&layout=compact&hide_border=true&bg_color=071B2D&title_color=42D6C5&text_color=D6E5F0" height="165"/>
 
-<br>
-
-<img src="https://streak-stats.demolab.com?user=phantomroot0x&hide_border=true&background=001a0d&ring=00ff66&fire=00ff66&currStreakLabel=00ff66&sideLabels=ccffdd&dates=ccffdd" width="80%"/>
+<img src="https://streak-stats.demolab.com?user=phantomroot0x&hide_border=true&background=071B2D&ring=42D6C5&fire=42D6C5&currStreakLabel=42D6C5&sideLabels=D6E5F0&dates=D6E5F0" width="80%"/>
 
 </div>
 
@@ -382,22 +389,18 @@ OBJECTIVE  : Learn. Build. Break. Analyze. Improve.
 
 **Interested in cybersecurity, SOC operations, Blue Team engineering, and technical collaboration.**
 
-<br>
+[![GitHub](https://img.shields.io/badge/GitHub-phantomroot0x-102A43?style=for-the-badge&logo=github)](https://github.com/phantomroot0x)
 
-[![GitHub](https://img.shields.io/badge/GitHub-phantomroot0x-001a0d?style=for-the-badge&logo=github&logoColor=00ff66)](https://github.com/phantomroot0x)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-zubair-a30395309)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-001a0d?style=for-the-badge&logo=linkedin&logoColor=00ff66)](https://www.linkedin.com/in/muhammad-zubair-a30395309)
-
-[![Email](https://img.shields.io/badge/Email-Contact-001a0d?style=for-the-badge&logo=gmail&logoColor=00ff66)](mailto:phantomroot0x@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-183A52?style=for-the-badge&logo=gmail)](mailto:phantomroot0x@gmail.com)
 
 <br>
 
-```text
-LEARN  →  BUILD  →  ANALYZE  →  DOCUMENT  →  IMPROVE
-```
+**PHANTOMROOT0X**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff66,50:003b20,100:001a0d&height=120&section=footer" width="100%"/>
+*Understand. Detect. Investigate. Defend.*
 
-**`[ SYSTEM STATUS: CONTINUOUSLY LEARNING ]`**
+`[ SYSTEM STATUS: CONTINUOUSLY LEARNING ]`
 
 </div>
