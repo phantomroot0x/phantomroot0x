@@ -97,7 +97,37 @@ My primary interest is understanding how security events are detected, correlate
 
 ## `03 // FEATURED PROJECTS`
 
-### 01. 🦠 Windows Malware Analysis & Incident Response
+---
+
+### 01. 🛡️ Wazuh SOC Detection & Monitoring Lab
+
+**Project:** Personal SOC Monitoring & Detection Engineering Lab  
+**Repository:** [soc-lab](https://github.com/phantomroot0x/Virtual-Lab-Setup-Security-Monitoring-Fundamental-Wazuh-Rules-Decoders)
+
+Built a virtual SOC monitoring environment using Wazuh SIEM, Kali Linux, and VirtualBox to practice endpoint monitoring, security-event investigation, and custom detection engineering.
+
+**Key Implementations:**
+
+- Deployed Wazuh Manager, Indexer, and Dashboard
+- Integrated Kali Linux as a monitored Wazuh Agent
+- Validated endpoint-to-manager communication
+- Generated and investigated authentication-failure events
+- Tested File Integrity Monitoring (FIM)
+- Performed Nmap reconnaissance and analyzed monitoring visibility
+- Developed a custom Wazuh decoder and detection rule
+- Mapped failed-login detection to MITRE ATT&CK T1110
+- Validated detection logic using `wazuh-logtest`
+- Verified live alerts in the Wazuh Dashboard
+- Created saved searches and security visualizations
+- Configured read-only SOC Analyst access using RBAC
+
+**Technology Stack:** Wazuh | Kali Linux | VirtualBox | Linux | Nmap | XML | MITRE ATT&CK | RBAC
+
+**Focus:** SIEM Deployment | Endpoint Monitoring | Detection Engineering | Log Analysis | SOC Operations
+
+---
+
+### 02. 🦠 Windows Malware Analysis & Incident Response
 
 **Repository:** [windows-malware-analysis-ir](https://github.com/phantomroot0x/windows-malware-analysis-ir)
 
@@ -121,7 +151,7 @@ A practical malware investigation project focused on examining suspicious Window
 
 ---
 
-### 02. 🛡️ Suricata + Zeek Network Security Monitoring
+### 03. 🛡️ Suricata + Zeek Network Security Monitoring
 
 **Repository:** [suricata-zeek-network-security-monitoring](https://github.com/phantomroot0x/suricata-zeek-network-security-monitoring)
 
@@ -148,7 +178,7 @@ A hands-on Network Security Monitoring lab combining Suricata IDS/IPS and Zeek t
 
 ---
 
-### 03. 🔍 IBM QRadar Manual Offense & Log Analysis
+### 04. 🔍 IBM QRadar Manual Offense & Log Analysis
 
 **Project:** Week 6 — SOC Analyst Training  
 **Repository:** [qradar-manual-offense-analysis](https://github.com/phantomroot0x/qradar-manual-offense-analysis)
@@ -179,7 +209,7 @@ A scenario-based SIEM investigation exercise focused on manually analyzing IBM Q
 
 ---
 
-### 04. 🔐 PhishGuard
+### 05. 🔐 PhishGuard
 
 **Repository:** [phishguard](https://github.com/phantomroot0x/phishguard)
 
@@ -198,7 +228,7 @@ A Python-based phishing analysis project designed to evaluate suspicious message
 
 ---
 
-### 05. 🔑 Password Strength Checker
+### 06. 🔑 Password Strength Checker
 
 **Repository:** [password-strength-checker](https://github.com/phantomroot0x/password-strength-checker)
 
